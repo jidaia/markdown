@@ -552,5 +552,5 @@ select id from tb_emp where name = '金庸' or id = (select id from tb_emp where
 6. 大表尽量避开高峰期执行`alter table`，防止锁表；
 7. 金额统一使用`decimal`，禁止float/double；时间字段新项目优先`datetime`；
 8. 多表连接一定要写关联条件，杜绝笛卡尔积；
-9. Datagrip快捷键 `Ctrl+Alt+L` 格式化SQL。
+9. Datagrip快捷键 `Ctrl+Alt+L` 格式化SQL 1。
 
